@@ -1,4 +1,4 @@
-import { snapshot, session, openTasks, personal, modern } from './state.js';
+import { snapshot, session, openTasks, personal, modern, browserMode } from './state.js';
 import { icon } from './icons.js';
 import { $, root, modal, act, avatar, btn, ib } from './components.js';
 import { esc, fmt, weekday } from './format.js';
@@ -20,12 +20,12 @@ function sidebar(){
   return `<aside class="side" aria-label="主导航">
   <button class="wordmark" ${act('nav','brief')}><img src="/favicon.svg" alt="">ChatRadar</button>
   <nav>${navItem('brief')}${navItem('follow')}${navItem('tasks',n?' <b class="pill">'+n+'</b>':'')}${navItem('search')}${navItem('reports')}
-  ${modern()?`<a class="navitem devlink" href="/progress.html">${icon('trend',19)}<span>开发进度</span><small>V0.4</small></a>`:''}</nav>
+  ${modern()&&!browserMode?`<a class="navitem devlink" href="/progress.html">${icon('trend',19)}<span>开发进度</span><small>V0.4</small></a>`:''}</nav>
   <div class="sidegroups"><div class="sideheading">群聊<span>${snapshot.brief.groups.length}</span></div>
   ${snapshot.brief.groups.map(g=>`<button class="navitem groupnav ${session.viewGroup===g.name?'selected':''}" ${act('group',g.name)}>${avatar(g.name)}<span title="${esc(g.name)}">${esc(g.name)}</span><small>${g.count}</small></button>`).join('')||btn('import','导入群聊','plus','','link')}
   </div><div class="asidefoot">${navItem('settings')}
   <button class="workspace" ${act('space')} aria-label="切换空间"><span class="spaceicon">${icon(personal()?'shield':'layers',18)}</span>
-  <span>${personal()?'我的空间':'演示空间'}<small>${personal()?'仅保存在本机':'使用虚构数据'}</small></span>${icon('swap',16)}</button>
+  <span>${personal()?'我的空间':'演示空间'}<small>${personal()?(browserMode?'仅存于此浏览器':'仅保存在本机'):'使用虚构数据'}</small></span>${icon('swap',16)}</button>
   </div></aside>`;
 }
 

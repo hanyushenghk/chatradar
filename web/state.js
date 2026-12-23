@@ -1,4 +1,9 @@
-// The server snapshot and all three indexes are replaced together on each refresh.
+// The static build sets the platform on <html>. Local Mac and Node tests stay unchanged.
+export const browserMode=typeof document!=='undefined' && document.documentElement.dataset.platform==='browser';
+export const browserPrivacy='聊天和附件由浏览器处理，不会上传。记录只保存在此浏览器的本站数据中，不跨设备同步。清除本站数据会删除记录。';
+export const browserSchedule='页面打开时按设备时间整理前一天的记录。关闭后暂停，下次打开时补最近一期。';
+
+// The snapshot and all three indexes are replaced together on each refresh.
 export let snapshot;
 export let messageById = new Map();
 export let topicById = new Map();

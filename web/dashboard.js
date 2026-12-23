@@ -1,4 +1,4 @@
-import { snapshot, session, personal, relevant, openTasks, modern } from './state.js';
+import { snapshot, session, personal, relevant, openTasks, modern, browserMode } from './state.js';
 import { icon } from './icons.js';
 import { landscape } from './art.js';
 import { act, avatar, btn, empty, ib } from './components.js';
@@ -17,6 +17,7 @@ function hero(){
 }
 
 function progressLink(){
+  if(browserMode)return '';
   return `<a class="progresslink" href="/progress.html">V0.4 开发进度${icon('chev',13)}</a>`;
 }
 
@@ -26,7 +27,7 @@ function briefTools(){
   const loading=session.digestRun?.loading;
   return `<div class="brief-tools">
     <button ${act('digest')} class="primary" ${loading||!snapshot.brief.topics.length?'disabled':''}>${icon('spark',16)}${loading?'正在生成…':session.digestRun?'重新生成简报':'生成跨群简报'}</button>
-    ${personal()?btn('nav','收件设置','settings','settings'):sim}
+    ${personal()?btn('nav',browserMode?'日报设置':'收件设置','settings','settings'):sim}
     ${progressLink()}</div>`;
 }
 
@@ -44,7 +45,7 @@ function demoPanel(){
 export function digestPanel(){
   const d=session.digestRun;
   if(!d)return '';
-  if(d.loading)return `<div class="brief-notice panel" role="status"><b>正在本机整理 ${fmt(snapshot.date)} 的讨论…</b><span>首次启动模型可能需要一两分钟，可继续浏览原文。</span></div>`;
+  if(d.loading)return `<div class="brief-notice panel" role="status"><b>正在本机整理 ${fmt(snapshot.date)} 的讨论…</b><span>${browserMode?'正在按议题提取原文。':'首次启动模型可能需要一两分钟，可继续浏览原文。'}</span></div>`;
   if(d.error)return `<div class="brief-notice panel" role="alert"><span>${esc(d.error)} 下方的规则摘录仍可使用。</span>${btn('digest','重试','refresh','','link')}</div>`;
   return `<section class="panel digest-result" aria-label="跨群简报">
     <div class="widgettitle">${icon('spark')}<h3>${fmt(snapshot.date)} · 跨群简报</h3>
@@ -71,6 +72,6 @@ function asideCards(){
 }
 
 export function dashboard(){
-  if(!snapshot.brief.count)return empty(snapshot.dates.length?'这一天暂无已导入的消息':'导入第一份群聊记录',snapshot.dates.length?'只展示本机已有资料。请选择有记录的日期，或继续导入。':'从 WhatsApp 导出聊天记录，选择 TXT 或 ZIP。你可以一次导入多个群。',snapshot.dates.length?btn('calendar','选择日期','calendar'):btn('import','导入聊天','upload','','primary'))+(modern()?`<div class="empty-tools">${personal()?btn('nav','收件设置','settings','settings','link'):btn('day','回到今日演示','calendar',snapshot.today,'link')}${progressLink()}</div>`:'');
+  if(!snapshot.brief.count)return empty(snapshot.dates.length?'这一天暂无已导入的消息':'导入第一份群聊记录',snapshot.dates.length?'只展示本机已有资料。请选择有记录的日期，或继续导入。':'从 WhatsApp 导出聊天记录，选择 TXT 或 ZIP。你可以一次导入多个群。',snapshot.dates.length?btn('calendar','选择日期','calendar'):btn('import','导入聊天','upload','','primary'))+(modern()?`<div class="empty-tools">${personal()?btn('nav',browserMode?'日报设置':'收件设置','settings','settings','link'):btn('day','回到今日演示','calendar',snapshot.today,'link')}${progressLink()}</div>`:'');
   return hero()+demoPanel()+importantPanel()+`<div id="digest" aria-live="polite">${digestPanel()}</div><div class="columns">${feed()}${asideCards()}</div>`;
 }

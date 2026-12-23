@@ -1,4 +1,4 @@
-import { snapshot, session, messageById, setState, personal } from './state.js';
+import { snapshot, session, messageById, setState, personal, browserMode } from './state.js';
 import { api, fetchState } from './api.js';
 import { $, toast, btn } from './components.js';
 import { fmt } from './format.js';
@@ -35,7 +35,7 @@ export async function demoEvent(action,el){
 
 export function requestDigest(){
   if(session.digestRun?.loading)return;
-  if(personal())return show('生成跨群简报',`<p>将从 ${fmt(snapshot.date,true)} 的已筛选消息中选择原文，在这台电脑上处理。原文可能含姓名、联系方式等个人信息。请确认你有权处理相关内容。</p><p class="quiet">模型不可用时显示本机规则摘录，结果仅在当前页面保留。</p>`,false,btn('close','取消')+btn('confirm-digest','确认生成','spark','','primary'));
+  if(personal())return show('生成跨群简报',`<p>将从 ${fmt(snapshot.date,true)} 的已筛选消息中选择原文，${browserMode?'在当前浏览器中按议题整理。':'在这台电脑上处理。'}原文可能含姓名、联系方式等个人信息。请确认你有权处理相关内容。</p><p class="quiet">${browserMode?'可按编号核对每条摘录，':'模型不可用时显示本机规则摘录，'}结果仅在当前页面保留。</p>`,false,btn('close','取消')+btn('confirm-digest','确认生成','spark','','primary'));
   return generateDigest();
 }
 

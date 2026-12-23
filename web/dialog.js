@@ -1,4 +1,4 @@
-import { session, snapshot } from './state.js';
+import { session, snapshot, browserMode } from './state.js';
 import { icon } from './icons.js';
 import { $, modal, root, act, ib } from './components.js';
 import { esc, fmt, weekday } from './format.js';
@@ -40,5 +40,5 @@ export function showKeywords(){
 }
 
 export function chooseSpace(){
-  show('切换空间',`<p class="quiet">两个空间的消息和偏好分别保存在本机。</p>${[['demo','演示空间','虚构的多群聊天与简报'],['personal','我的空间','我导入的聊天记录']].map(([id,s,desc])=>`<button class="option" ${act('switch',id)}><span>${s}<small>${desc}</small></span>${icon(session.space===id?'check':'chev')}</button>`).join('')}`);
+  show('切换空间',`<p class="quiet">两个空间的消息和偏好分别保存在${browserMode?'当前浏览器，不跨设备同步':'本机'}。</p>${[['demo','演示空间','虚构的多群聊天与简报'],['personal','我的空间','我导入的聊天记录']].map(([id,s,desc])=>`<button class="option" ${act('switch',id)}><span>${s}<small>${desc}</small></span>${icon(session.space===id?'check':'chev')}</button>`).join('')}`);
 }

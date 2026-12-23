@@ -14,7 +14,10 @@ def product_files():
                      and file.name != "progress.html")
     paths.extend(ROOT.glob("*.command"))
     paths.extend(ROOT.glob("examples/*.zip"))
-    paths.append(ROOT / "package.json")
+    paths.extend(ROOT / name for name in ("package.json", "package-lock.json", "vercel.json", ".vercelignore"))
+    for folder in ("cloud", "cloud/media-package"):
+        paths.extend(f for f in (ROOT / folder).iterdir()
+                     if f.is_file() and f.suffix in (".py", ".js", ".mjs", ".json", ".txt"))
     return sorted(paths)
 
 

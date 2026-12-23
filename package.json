@@ -10,6 +10,11 @@
     "test:ui": "node --test tests/ui*.test.mjs",
     "test:browser": "node tests/browser.cjs && node tests/browser_v02.cjs && node tests/browser_refactor.cjs",
     "test:media": "node tests/browser_v03.cjs",
-    "test:load": "python3 -B tests/corpus_load.py"
+    "test:load": "python3 -B tests/corpus_load.py",
+    "build": "node cloud/build.mjs",
+    "test:cloud": "node tests/browser_cloud.cjs"
+  },
+  "dependencies": {
+    "pyodide": "0.29.3"
   }
 }

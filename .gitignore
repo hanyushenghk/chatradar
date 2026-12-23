@@ -3,3 +3,10 @@ __pycache__/
 *.py[cod]
 .DS_Store
 .test-artifacts/
+
+# Web build dependencies and local deployment metadata
+node_modules/
+.vercel/
+/dist/
+.env
+.env.*

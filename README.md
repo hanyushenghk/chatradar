@@ -1,4 +1,10 @@
-# ChatRadar V0.4 · 本机试用版
+# ChatRadar V0.4 · 网页版与 Mac 本机版
+
+[打开 ChatRadar](https://chatradar.hkcompass.org/) · [浏览器版本说明](docs/VERCEL.md)
+
+网页版在浏览器内执行相同的 Python 导入与简报逻辑。导入的聊天不上传到 Vercel。资料保存在当前网站的浏览器存储中，不同设备、浏览器和域名不会互相同步。清除站点数据会删除记录。请勿在共享设备上处理私人聊天。
+
+## Mac 本机版
 
 双击「启动 ChatRadar.command」，在浏览器打开 [本机简报](http://127.0.0.1:8765/)。如果预览已经运行，直接使用链接即可。也可以在 chatradar 目录执行 `python3 -B server.py --port 8765`，按 Control + C 停止。文字导入和规则简报只需 Python 3.9 或更高版本。不会安装登录项，不会向其他人发消息。
 

@@ -1,4 +1,4 @@
-import { session, snapshot, messageById, personal } from './state.js';
+import { session, snapshot, messageById, personal, browserMode, browserSchedule } from './state.js';
 import { icon } from './icons.js';
 import { btn, empty } from './components.js';
 import { esc, fmt, stamp, weekday } from './format.js';
@@ -31,11 +31,11 @@ function reportDigest(r){
 export function reportsPage(){
   const p=snapshot.prefs;
   return `<div class="narrow"><div class="panel block"><div class="widgettitle">${icon('clock')}<h3>${p.schedule?'每天 '+p.time+' 收取简报':'尚未开启定时简报'}</h3>${btn('nav','设置','settings','settings','link end')}</div>
-  <p class="quiet">本机服务运行时，按电脑时间整理前一天的已导入内容。${p.autoDigest&&p.schedule?'新一期日报会自动附上跨群简报。':''}下方为生成时的记录，点开日期查看补录后的最新简报。</p></div>
+  <p class="quiet">${browserMode?browserSchedule:'本机服务运行时，按电脑时间整理前一天的已导入内容。'}${p.autoDigest&&p.schedule?'新一期日报会自动附上跨群简报。':''}下方为生成时的记录，点开日期查看补录后的最新简报。</p></div>
   ${snapshot.reports.map(r=>`<section class="panel block"><div class="widgettitle"><h3>${fmt(r.date,true)} · ${weekday(r.date)}</h3>${btn('day','查看简报','arrow',r.date,'link end')}</div>
   <small>${stamp(r.created)} 生成 · ${r.count} 条消息 · ${r.topics.length} 个议题</small>
   ${importantPanel(r)}${reportDigest(r)}
-  ${r.topics.length?r.topics.slice(0,10).map((s,i)=>`<h4>${esc(s)}</h4><p>${esc(r.extracts?.[i]||'')}</p>`).join(''):'<p class="quiet">本期没有可展示的议题，请检查导入范围与排除词。</p>'}</section>`).join('')||empty('还没有日报记录','在偏好设置中打开定时简报，服务运行时自动生成。')}</div>`;
+  ${r.topics.length?r.topics.slice(0,10).map((s,i)=>`<h4>${esc(s)}</h4><p>${esc(r.extracts?.[i]||'')}</p>`).join(''):'<p class="quiet">本期没有可展示的议题，请检查导入范围与排除词。</p>'}</section>`).join('')||empty('还没有日报记录',browserMode?(p.schedule?'下一期日报将在设定时间后打开页面时生成。':'在偏好设置中开启定时日报。'):'在偏好设置中打开定时简报，服务运行时自动生成。')}</div>`;
 }
 
 export function showDigestSources(reportDate=''){

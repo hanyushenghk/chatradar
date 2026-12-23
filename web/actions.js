@@ -1,4 +1,4 @@
-import { session, snapshot, messageById, selectPage } from './state.js';
+import { session, snapshot, messageById, selectPage, browserMode } from './state.js';
 import { api } from './api.js';
 import { render } from './shell.js';
 import { mutate, load, boot } from './sync.js';
@@ -85,7 +85,7 @@ export async function action(a,id,el){
     case 'keywords':return showKeywords();
     case 'import':return importDialog();
     case 'remove':return removeFile(id);
-    case 'clear':return show('确认清空我的空间？','<p>聊天记录、摘要、待办、偏好和日报将从应用内移除，定时日报与自动收件会关闭。原始文件和已下载的简报将保留，重新启用自动收件会再次导入目录中的文件。</p>',false,btn('close','取消')+btn('confirm-clear','确认清空','trash','','primary dangerfill'));
+    case 'clear':return show('确认清空我的空间？',browserMode?'<p>此浏览器中「我的空间」的记录、摘要、待办、偏好和日报将被删除，定时日报也会关闭。原始文件和已下载的简报将保留。</p>':'<p>聊天记录、摘要、待办、偏好和日报将从应用内移除，定时日报与自动收件会关闭。原始文件和已下载的简报将保留，重新启用自动收件会再次导入目录中的文件。</p>',false,btn('close','取消')+btn('confirm-clear','确认清空','trash','','primary dangerfill'));
     case 'confirm-clear':return clearSpace();
     case 'ai':return summarizeTopic(el);
   }

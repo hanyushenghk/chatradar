@@ -1,0 +1,13 @@
+.local/
+.test-artifacts/
+.git/
+.env*
+node_modules/
+**/node_modules/
+**/__pycache__/
+api/
+docs/
+tests/
+native/
+scripts/
+dist/

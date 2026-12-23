@@ -1,4 +1,4 @@
-import { session, snapshot, setState, selectPage } from './state.js';
+import { session, snapshot, setState, selectPage, browserMode } from './state.js';
 import { api, fetchState } from './api.js';
 import { root, modal, btn, empty, toast } from './components.js';
 import { esc } from './format.js';
@@ -25,7 +25,13 @@ export async function mutate(patch,cb) {
 }
 
 export async function boot(){
-  try{await load('');}catch(e){root.innerHTML=empty('无法打开本机简报',esc(e.message),btn('retry','重试','refresh'));}
+  const retry=root.querySelector('[data-act="retry"]');
+  if(retry instanceof HTMLButtonElement){
+    if(retry.disabled)return;
+    retry.disabled=true;
+    retry.textContent='正在重试…';
+  }
+  try{await load('');}catch(e){root.innerHTML=empty(browserMode?'无法打开浏览器简报':'无法打开本机简报',esc(e.message),btn('retry','重试','refresh'));}
 }
 
 let polling=false;
@@ -53,7 +59,7 @@ async function poll(){
       }
       setState(data);render();
     }
-  }catch{toast('本机服务暂时无法连接，稍后会自动重试');}finally{polling=false;}
+  }catch{toast(browserMode?'暂时无法更新浏览器简报，稍后会自动重试。':'本机服务暂时无法连接，稍后会自动重试');}finally{polling=false;}
 }
 
 export function startPolling(){
