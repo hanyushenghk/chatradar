@@ -1,0 +1,15 @@
+{
+  "name": "chatradar",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -B server.py",
+    "test": "npm run test:api && npm run test:ui",
+    "test:api": "python3 -B -m unittest discover -s tests",
+    "test:ui": "node --test tests/ui*.test.mjs",
+    "test:browser": "node tests/browser.cjs && node tests/browser_v02.cjs && node tests/browser_refactor.cjs",
+    "test:media": "node tests/browser_v03.cjs",
+    "test:load": "python3 -B tests/corpus_load.py"
+  }
+}

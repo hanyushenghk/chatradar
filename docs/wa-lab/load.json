@@ -1,0 +1,125 @@
+{
+  "ac": "AC-17",
+  "baseline": "c45d2820",
+  "synthetic": true,
+  "scope": "local Store",
+  "python": "3.9.6",
+  "groups": 20,
+  "days": 100,
+  "messages": 100000,
+  "txt": 10,
+  "zip": 10,
+  "generated_seconds": 0.0537,
+  "stages": {
+    "import": {
+      "seconds": 0.9329,
+      "expected": {
+        "files": 20,
+        "errors": 0,
+        "date": "2026-12-22",
+        "skipped": 0,
+        "added": 100000,
+        "duplicates": 0
+      },
+      "actual": {
+        "files": 20,
+        "date": "2026-12-22",
+        "errors": 0,
+        "added": 100000,
+        "duplicates": 0,
+        "skipped": 0
+      },
+      "passed": true
+    },
+    "replay": {
+      "seconds": 0.979,
+      "expected": {
+        "files": 20,
+        "errors": 0,
+        "date": "2026-12-22",
+        "skipped": 0,
+        "added": 0,
+        "duplicates": 100000
+      },
+      "actual": {
+        "files": 20,
+        "date": "2026-12-22",
+        "errors": 0,
+        "added": 0,
+        "duplicates": 100000,
+        "skipped": 0
+      },
+      "passed": true
+    },
+    "restart": {
+      "seconds": 0.4883,
+      "expected": {
+        "stored": 100000,
+        "unique": 100000,
+        "dates": 100,
+        "latest": "2026-12-22",
+        "balanced": true,
+        "groups": 20,
+        "daily": 1000,
+        "hourly": 1000,
+        "topics": 5,
+        "references": 1000,
+        "exact_refs": true
+      },
+      "actual": {
+        "stored": 100000,
+        "unique": 100000,
+        "dates": 100,
+        "latest": "2026-12-22",
+        "balanced": true,
+        "groups": 20,
+        "daily": 1000,
+        "hourly": 1000,
+        "topics": 5,
+        "references": 1000,
+        "exact_refs": true
+      },
+      "passed": true
+    },
+    "overflow": {
+      "seconds": 0.3658,
+      "expected": {
+        "batch21": true,
+        "record100001": true,
+        "single50001": true,
+        "added": 0,
+        "unchanged": true
+      },
+      "actual": {
+        "batch21": true,
+        "record100001": true,
+        "single50001": true,
+        "added": 0,
+        "unchanged": true
+      },
+      "passed": true
+    },
+    "daily": {
+      "seconds": 0.8303,
+      "expected": {
+        "stored": 100000,
+        "reports": 1,
+        "date": "2026-12-22",
+        "count": 1000,
+        "topics": 5,
+        "extracts": 5
+      },
+      "actual": {
+        "stored": 100000,
+        "reports": 1,
+        "date": "2026-12-22",
+        "count": 1000,
+        "topics": 5,
+        "extracts": 5
+      },
+      "passed": true
+    }
+  },
+  "seconds": 3.6509,
+  "passed": true
+}

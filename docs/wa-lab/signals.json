@@ -1,0 +1,111 @@
+{
+  "ac": "AC-21",
+  "baseline": "c45d2820",
+  "synthetic_text": true,
+  "days": 6,
+  "groups": 2,
+  "text": 306,
+  "repeated_media": 24,
+  "summary": {
+    "default": {
+      "rules": 6,
+      "selected": 0,
+      "condition": 0
+    },
+    "keyword": {
+      "rules": 6,
+      "selected": 6,
+      "condition": 6
+    }
+  },
+  "runs": {
+    "default": [
+      {
+        "rules": true,
+        "selected": false,
+        "condition": false,
+        "evidence": 12,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": false,
+        "condition": false,
+        "evidence": 12,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": false,
+        "condition": false,
+        "evidence": 12,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": false,
+        "condition": false,
+        "evidence": 12,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": false,
+        "condition": false,
+        "evidence": 12,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": false,
+        "condition": false,
+        "evidence": 12,
+        "mode": "model"
+      }
+    ],
+    "keyword": [
+      {
+        "rules": true,
+        "selected": true,
+        "condition": true,
+        "evidence": 10,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": true,
+        "condition": true,
+        "evidence": 10,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": true,
+        "condition": true,
+        "evidence": 10,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": true,
+        "condition": true,
+        "evidence": 10,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": true,
+        "condition": true,
+        "evidence": 10,
+        "mode": "model"
+      },
+      {
+        "rules": true,
+        "selected": true,
+        "condition": true,
+        "evidence": 10,
+        "mode": "model"
+      }
+    ]
+  }
+}

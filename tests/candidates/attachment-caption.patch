@@ -1,0 +1,29 @@
+diff --git a/importer.py b/importer.py
+--- a/importer.py
++++ b/importer.py
+@@ -168,13 +168,22 @@
+         if pending is None:
+             return
+         at, sender, lines = pending
+-        body = "\n".join(lines).strip()
+-        if not body or _MEDIA.fullmatch(body) or body.startswith(_SYSTEM):
++        # Keep the V0.2 identity even when two different files have the same caption.
++        original = "\n".join(lines).strip()
++        first = 0
++        for line in lines:
++            # Only remove complete marker lines before any caption text.
++            label = line.strip().translate(_MARKS).strip()
++            if label and not _MEDIA.fullmatch(label):
++                break
++            first += 1
++        body = "\n".join(lines[first:]).strip() if first else original
++        if not body or original.startswith(_SYSTEM):
+             skipped += 1
+             return
+         if len(result) >= MAX_MESSAGES:
+             raise ValueError("单文件超过 5 万条消息，请分批导入。")
+-        fields = [group, at, sender, body]
++        fields = [group, at, sender, original]
+         fingerprint = json.dumps(fields, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+         occurrences[fingerprint] += 1
+         # Two identical messages in one export survive, but importing that same file is idempotent.

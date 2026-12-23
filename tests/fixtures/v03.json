@@ -1,0 +1,191 @@
+{
+  "messages": [
+    {
+      "id": "8202c30e397507ac6eb547cc2a6c8144d3958cf55517afb4a4f63d0efc2f3db1",
+      "group": "QA-Winter",
+      "at": "2026-12-22T09:10:00",
+      "sender": "Test0",
+      "text": "请在周五前确认报价。",
+      "media": "audio",
+      "caption": "",
+      "parts": [
+        {
+          "index": 0,
+          "kind": "audio",
+          "text": "请在周五前确认报价。",
+          "key": "f8808fe8ed291f572e537c15dbbf675f856436e3a4f76512a5a0203901658326"
+        }
+      ]
+    },
+    {
+      "id": "b72a95e500efb4e6b24fc24db9209909a7652cfe8296f54d08d40c71711e885b",
+      "group": "QA-Winter",
+      "at": "2026-12-22T09:11:00",
+      "sender": "Test1",
+      "text": "请在周五前确认报价。",
+      "media": "audio",
+      "caption": "",
+      "parts": [
+        {
+          "index": 0,
+          "kind": "audio",
+          "text": "请在周五前确认报价。",
+          "key": "af1c915911b80e525668d5361489bb192d65fbc5cea10c0e2055655a2e1698d4"
+        }
+      ]
+    },
+    {
+      "id": "fb3ffb8eb0c162ada8e73e606346e509137a9094e6f0a6832942a1b127fb0108",
+      "group": "QA-Winter",
+      "at": "2026-12-22T09:12:00",
+      "sender": "Test2",
+      "text": "付款截止 2026/12/30",
+      "media": "image",
+      "caption": "",
+      "parts": [
+        {
+          "index": 0,
+          "kind": "image",
+          "text": "付款截止 2026/12/30",
+          "key": "6bc3cd0c24f9b1d06ba1d6b9c636793e261b492b31d6ef69941731c93e8081b9"
+        }
+      ]
+    },
+    {
+      "id": "f892b43577949ad3f40f3b8f17dfc8e9958f40a328cbafabc890c76e7a4fe808",
+      "group": "QA-Winter",
+      "at": "2026-12-22T09:13:00",
+      "sender": "Test3",
+      "text": "付款截止 2026/12/30",
+      "media": "image",
+      "caption": "",
+      "parts": [
+        {
+          "index": 0,
+          "kind": "image",
+          "text": "付款截止 2026/12/30",
+          "key": "b81bab3c22a3ec79bc114babcb9bec29e45a3c2cd7f82eb7b2eec002cc838dbc"
+        }
+      ]
+    },
+    {
+      "id": "afac984e82dbf81873d366f08b853cf9a478bd1349b4211e4cc2d181d6861466",
+      "group": "QA-Winter",
+      "at": "2026-12-22T09:14:00",
+      "sender": "Test4",
+      "text": "付款截止 2026/12/30",
+      "media": "image",
+      "caption": "",
+      "parts": [
+        {
+          "index": 0,
+          "kind": "image",
+          "text": "付款截止 2026/12/30",
+          "key": "f11a1fa0344b8918811d2206acce008bee569424f232940a9a34bf841756dace"
+        }
+      ]
+    },
+    {
+      "id": "e55161f87f42c0c3b9fd804b1d6043b9bf5c5d540259ec8d92a82d29ad3f259d",
+      "group": "QA-Winter",
+      "at": "2026-12-22T10:10:00",
+      "sender": "Test",
+      "text": "如果能保留报表格式，每月愿意付 39 美元。"
+    },
+    {
+      "id": "6902f9e1c78e2ec9e78f42bfea5c490cef538c4c00ca31c0f820179ec5359c20",
+      "group": "QA-Winter",
+      "at": "2026-12-22T10:11:00",
+      "sender": "Test",
+      "text": "这些资料仅用于演示。"
+    }
+  ],
+  "lastImport": "2026-12-23T09:00:00",
+  "reports": [
+    {
+      "date": "2026-12-22",
+      "created": "2026-12-23T09:00:00",
+      "count": 7,
+      "important": [
+        {
+          "id": "8202c30e397507ac6eb547cc2a6c8144d3958cf55517afb4a4f63d0efc2f3db1",
+          "kinds": [
+            "报价",
+            "截止日期",
+            "需回复"
+          ]
+        },
+        {
+          "id": "b72a95e500efb4e6b24fc24db9209909a7652cfe8296f54d08d40c71711e885b",
+          "kinds": [
+            "报价",
+            "截止日期",
+            "需回复"
+          ]
+        },
+        {
+          "id": "fb3ffb8eb0c162ada8e73e606346e509137a9094e6f0a6832942a1b127fb0108",
+          "kinds": [
+            "付款",
+            "截止日期"
+          ]
+        },
+        {
+          "id": "f892b43577949ad3f40f3b8f17dfc8e9958f40a328cbafabc890c76e7a4fe808",
+          "kinds": [
+            "付款",
+            "截止日期"
+          ]
+        },
+        {
+          "id": "afac984e82dbf81873d366f08b853cf9a478bd1349b4211e4cc2d181d6861466",
+          "kinds": [
+            "付款",
+            "截止日期"
+          ]
+        },
+        {
+          "id": "e55161f87f42c0c3b9fd804b1d6043b9bf5c5d540259ec8d92a82d29ad3f259d",
+          "kinds": [
+            "商机"
+          ]
+        }
+      ],
+      "topics": [
+        "这些资料仅用于演示。",
+        "如果能保留报表格式",
+        "QA-Winter · 待办提醒",
+        "QA-Winter · 待办提醒"
+      ],
+      "extracts": [
+        "这些资料仅用于演示。",
+        "如果能保留报表格式，每月愿意付 39 美元。",
+        "付款截止 2026/12/30",
+        "请在周五前确认报价。"
+      ]
+    }
+  ],
+  "inbox": [],
+  "seen": {},
+  "prefs": {
+    "keywords": [
+      "报表"
+    ],
+    "exclude": [
+      "测试专用排除"
+    ],
+    "following": [
+      "t_1b768551dbf337a3e4f4"
+    ],
+    "done": [
+      "8202c30e397507ac6eb547cc2a6c8144d3958cf55517afb4a4f63d0efc2f3db1"
+    ],
+    "time": "08:00",
+    "schedule": true,
+    "watch": false,
+    "watchAudio": false,
+    "watchImage": false,
+    "receive": false,
+    "autoDigest": false
+  }
+}

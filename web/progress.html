@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>开发进度 · ChatRadar</title>
+<style>
+:root{font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#1d302c;background:#f5f8f6}*{box-sizing:border-box}body{max-width:910px;margin:auto;padding:24px 26px 60px}nav,header,article,.row{display:flex;align-items:center;gap:18px}nav{justify-content:space-between;padding:0 2px 22px}nav b{color:#104235;letter-spacing:-.6px;font-size:22px}a{font-size:14px;color:#106b56;text-decoration:none}header{justify-content:space-between;background:linear-gradient(120deg,#e1f0e7,#e6f5eb);border-radius:18px;padding:26px 30px;position:relative;overflow:hidden}h1,h2,h3,p{margin:0}h1{font-size:26px;margin:7px 0;letter-spacing:-.5px}header p{max-width:535px}small{font-size:12px;color:#668078}header small{color:#166b54;font-size:13px;font-weight:600}p{color:#536760;font-size:14px}aside{flex:none;width:110px;aspect-ratio:1;border-radius:50%;padding:8px;background:conic-gradient(#13715b 100%,#c9dfd4 0)}aside div{background:#e6f4eb;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;line-height:1.3}aside b{font-size:24px;color:#124539}aside small{font-size:12px}.row{margin:23px 0 12px;justify-content:space-between;flex-wrap:wrap;gap:6px}h2{font-size:17px}h3{font-size:16px;margin-bottom:4px}section{border-radius:15px;padding:0 23px;background:#fff;border:1px solid #e1e8e5}article{padding:17px 0}article+article{border-top:1px solid #e9efeb}article div{flex:1}article i{font:600 12px monospace;color:#668278}article span{font-size:12px;line-height:25px;background:#f0f3f1;color:#667b73;border-radius:7px;padding:0 10px}article small{font-size:11px}.ok{color:#10664a;background:#e4f6ec}.go{color:#375fac;background:#ebf1ff}.off{color:#945913;background:#fff3dc}footer{padding:18px 3px}footer p{font-size:13px}footer b{font-size:13px}
+@media(max-width:610px){body{padding:14px}aside{width:76px;padding:5px}aside b{font-size:18px}aside small{font-size:10px}header{padding:16px;gap:8px}header p{font-size:12px}h1{font-size:20px}section{padding:0 13px}article{gap:5px;display:grid;grid-template-columns:1fr auto;align-items:start}article i{display:none}article span{font-size:11px;padding:0 5px}article p{font-size:13px}}
+
+#wa-lab{padding:23px;margin:0 0 26px;scroll-margin-top:15px}
+#wa-lab h1{font-size:23px}#wa-lab .eyebrow{color:#176b57;font-weight:650}
+#wa-lab .figures{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
+#wa-lab .figures div{background:#f1f8f4;border-radius:10px;padding:12px 14px}
+#wa-lab .figures b{display:block;color:#13533e;font-size:24px;line-height:1.35}
+#wa-lab .figures span{font-size:13px;color:#486257}
+#wa-lab h3{margin:18px 0 5px}#wa-lab .bar{display:grid;grid-template-columns:98px 1fr 46px;align-items:center;gap:12px;font-size:13px;margin:9px 0}
+#wa-lab .scale{background:#eaf0ed;height:9px;border-radius:7px}
+#wa-lab .fill{height:100%;background:#1b8668;border-radius:7px}
+#wa-lab .note{background:#fff5e1;border-radius:10px;padding:12px 15px;color:#76511c;margin:16px 0}
+#wa-lab details{border-top:1px solid #e8eeeb;padding:11px 0 5px}
+#wa-lab summary{font-weight:600;font-size:14px;cursor:pointer}#wa-lab details p{padding:8px 0 3px}
+@media(max-width:550px){#wa-lab{padding:15px}#wa-lab h1{font-size:20px}#wa-lab .figures{grid-template-columns:1fr;gap:5px}#wa-lab .figures div{display:flex;align-items:center;gap:13px;padding:7px 10px}#wa-lab .figures b{font-size:17px;min-width:75px}#wa-lab .bar{gap:6px;grid-template-columns:90px 1fr 38px}}
+.v3-try{margin-top:18px;padding:15px 18px;border-radius:12px;background:#eff8f4}.v3-try a{color:#0c684f;font-weight:600}.v3-try p{margin-top:6px;color:#49655e}#v03 article div{flex:1}
+.status-title{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.status-title strong{font-size:13px;color:#175a44}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 4px}.results>div{color:#51665f;background:#f5f8f6;border-radius:10px;padding:10px 15px;font-size:13px}.results strong{display:block;color:#104235;font-size:24px;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+.v3-try a{display:inline-flex;align-items:center;color:white;background:#10674f;padding:9px 15px;border-radius:9px;font-weight:600}.v3-try a:hover{background:#0e503e}
+.verify{padding:20px 23px}.verify p{margin:10px 0 0}.verify b{color:#1a3e31}.archive>summary{cursor:pointer;font-size:14px;padding:17px 0;color:#176b58;font-weight:600}
+@media(max-width:580px){.results{gap:4px;grid-template-columns:1fr}.results>div{display:flex;justify-content:space-between;align-items:center;padding:6px 11px;font-size:12px}.results strong{font-size:17px}.status-title strong{font-size:11px}#v03{padding:13px!important}.verify{padding:13px}.v3-try{padding:13px}}
+</style></head><body>
+<nav><b>ChatRadar</b><a href="/">打开每日简报 →</a></nav>
+<section id="v04" class="verify">
+<small style="color:#166b54;font-weight:650">V0.4　/　开发进度　·　2026 年 12 月 23 日</small>
+<div class="status-title"><h1>本机版架构重构</h1><strong>5 项验收通过</strong></div>
+<p>升级后，原有消息、关注议题和日报可以继续使用。语音和图片仍在这台 Mac 上处理。</p>
+<div class="results"><div><strong>154 / 154</strong>服务与前端测试通过</div><div><strong>192 / 192</strong>日期组合验证通过</div><div><strong>100,000</strong>合成消息压力测试</div></div>
+<article><i>01</i><div><h3>旧资料直接打开</h3><p>用旧版创建的模拟资料重开后，7 条消息、关注、待办和 1 期日报一致。原文件保持不变。</p></div><span class="ok">已验证</span></article>
+<article><i>02</i><div><h3>导入与本机识别</h3><p>导入、识别与存储分别处理。重传相同的采购群样例，7 条消息均去重，5 个附件复用识别结果。</p></div><span class="ok">已验证</span></article>
+<article><i>03</i><div><h3>消息和日报分开维护</h3><p>检索、重点筛选和历史来源分别测试。补识别后，历史日报保留原摘要，变动的原文提示查看最新简报。</p></div><span class="ok">已验证</span></article>
+<article><i>04</i><div><h3>提交前逐份确认</h3><p>确认授权前，文件留在浏览器。日期有歧义时，只有全部选好才会导入。模拟 12 次并发提交同一条消息，只新增 1 条。</p></div><span class="ok">已验证</span></article>
+<article><i>05</i><div><h3>手机与桌面操作</h3><p>320 像素窄屏下，两份文件可分别选择日期顺序。桌面验证了 6 条重点、5 类筛选和原文定位。</p></div><span class="ok">已验证</span></article>
+<div class="v3-try"><a href="/sample.zip" download>下载模拟群聊 ZIP ↓</a><p>在「导入聊天」中勾选语音和图片识别，选择下载的 ZIP。打开 2026 年 12 月 22 日，查看 6 条重点消息及对应原文。</p></div>
+</section>
+<details class="archive"><summary>查看 V0.3 群消息处理与识别测试</summary>
+<section id="v03" style="margin-bottom:22px;padding:20px 23px"><small style="color:#166b54;font-weight:650">V0.3　/　开发进度　·　2026 年 12 月 23 日</small><div class="status-title"><h1>群消息处理升级</h1><strong>4 / 4 已完成</strong></div>
+<p>本机版已可试用。语音和图片识别默认关闭，可在导入时分别开启。</p>
+<div class="results"><div><strong>135 / 135</strong>自动化测试通过</div><div><strong>6,992</strong>公开样例文字消息</div><div><strong>100,000</strong>合成压力测试消息</div></div>
+<article><i>01</i><div><h3>重要消息识别</h3><p>已接入五类筛选和原文定位。相同的六天付费意向测试，默认简报从 0/6 提升到 6/6。</p></div><span class="ok">已验证</span></article>
+<article><i>02</i><div><h3>语音自动转文字</h3><p>已用中英文测试录音跑通本机转写和定时日报。两笔预算和周五期限均保留，摘要漏项时改用原文摘录。</p></div><span class="ok">已验证</span></article>
+<article><i>03</i><div><h3>图片文字识别</h3><p>已验证三张模拟图片。收据总额 USD 128.50、订单号 HK-2048、付款期限和截图中的报价请求均进入定时简报。</p></div><span class="ok">已验证</span></article>
+<article><i>04</i><div><h3>多语言和日期</h3><p>96 个模板分别测试两位和四位年份。144 组自动识别，48 组需确认，192 组最终时间全部正确。支持中、英、西、葡、法、德六种语言的常用重点词。</p></div><span class="ok">已验证</span></article>
+<div class="v3-try"><a href="/sample.zip" download>下载模拟群聊 ZIP ↓</a><p>包含中英文语音各一段、三张图片和两条文字。在「导入聊天」勾选语音和图片识别，导入后查看 12 月 22 日的简报。</p></div></section>
+<section class="verify"><h2>本轮复测</h2>
+<p><b>附件匹配</b>　92 份图片说明均保留，日报中混入文件名的次数从 92 次降到 0 次。找不到指定路径或文件同名时，系统会报告错误。</p>
+<p><b>数字识别</b>　把 60 段公开英语数字录音组合成 6 串，5 串完全正确，1 串少读一位。付款金额、订单号和期限请对照原始资料。</p>
+<p><b>日报记录</b>　重传补识别后，旧日报不会引用新文字。请按聊天日期打开最新简报。</p></section>
+</details>
+<details class="archive"><summary>查看 V0.2 历史测试和交付清单</summary>
+<section id="wa-lab">
+<small class="eyebrow">2026 年 12 月 23 日　/　独立测试 · c45d2820</small>
+<h1>WhatsApp 批量测试结果</h1>
+<p>导入和去重通过。默认简报会遗漏低频议题，带说明的图片会把文件名带进日报。</p>
+<div class="figures">
+<div><b>6,992</b><span>公开样例文字消息</span></div>
+<div><b>100,000</b><span>合成压力测试消息</span></div>
+<div><b>48</b><span>经 WhatsApp 采集的录音</span></div>
+</div>
+<h3>一天只说一次的付费需求，会出现在简报里吗？</h3>
+<p>用同一批模拟聊天对照 6 天。每天有 5 个热议话题和 1 条附条件的报价。完整议题列表每天都能找到报价。</p>
+<div class="bar"><span>默认简报</span><div class="scale"></div><b>0 / 6</b></div>
+<div class="bar"><span>设置关注词后</span><div class="scale"><div class="fill"></div></div><b>6 / 6</b></div>
+<p>关注「装箱清单」后，简报每次都保留了金额和排版要求。这组定向测试只反映上述场景。</p>
+<p class="note">V0.2 只汇总文字。附件测试验证了导入、过滤与格式转换，图片内容和语音内容仍不会进入摘要。</p>
+<details><summary>公开聊天与本机 AI 实测</summary><p>7 份样本共 7,676 条带时间的记录，跳过 679 条媒体占位和 5 条系统或无发言人记录。615 个日期的 6,992 条文字均可定位。重复导入新增 0 条。</p><p>选出一个样本最活跃的 10 天，共 899 条消息，Qwen 取样 100 条，40 个议题中生成 27 段模型摘要、13 段原文摘录。引用已检查，未逐条评定语义准确率。</p></details>
+<details><summary>图片和语音的实际处理结果</summary><p>下载 46 张官方贴纸、48 段 Twi 语录音、3,000 段独立口述数字。抽取 108 段录音转为 Ogg Opus，全部回读成功。22 个模拟混合 ZIP 共保留 44 条文字。92 份带图片说明的日报均混入了附件名，隔离修复后降为 0 份。这项修复已在 V0.3 应用。</p></details>
+<details><summary>日期兼容性与压力测试</summary><p>根据 96 种格式模板生成 192 个独立用例。120 个日期完全正确，24 个两位年份开头的用例错读，48 个年、日、月顺序的用例只导入部分记录。上述 7 份公开聊天没有发生这类日期错误。</p><p>20 群、100 天、10 万条合成文字在本机服务层导入耗时 0.93 秒。重放新增 0 条。超出容量时数据保持不变。</p></details>
+</section>
+<header><div><small>V0.2　/　开发进度</small><h1>V0.2 原有交付清单</h1><p>先在演示空间点「模拟收件」，再点「生成跨群简报」。点「核对原文」查看第 2 条，确认每月 39 美元的付费前提。</p></div><aside><div><b>7 / 7</b><small>已完成</small></div></aside></header>
+<div class="row"><h2>首轮验收记录</h2><small>更新于 2026-12-23 08:16（UTC+8）</small></div>
+<section><article><i>01</i><div><h3>需求与接口设计</h3><p>六项验收条件覆盖接收、去重、测试演示、简报、进度及定时摘要。</p><small>docs/V02.md · AC-11 至 AC-16</small></div><span class="ok">已完成</span></article><article><i>02</i><div><h3>企业群消息接收</h3><p>使用本机 HTTP 验证授权范围、签名、并发重放及失败重试。尚无真实 Meta 投递。</p><small>tests/test_webhook.py · 8 项通过</small></div><span class="ok">合成事件通过</span></article><article><i>03</i><div><h3>新消息演示</h3><p>新增 3 条，忽略 1 条私聊，重复收件不重复计数，重置回 41 条。</p><small>AC-13 · Chrome</small></div><span class="ok">实测通过</span></article><article><i>04</i><div><h3>多群简报</h3><p>从 44 条中选取 7 个群共 12 条。针对金额、期限和付费条件的误写，增加核对规则和带编号的原话。</p><small>tests/test_digest.py · 10 项通过</small></div><span class="ok">本机实测</span></article><article><i>05</i><div><h3>本机模型</h3><p>Apple 智能未开启。Qwen2.5 已在这台 Mac 离线生成了中文简报。未调用云端模型。</p><small>AC-14 · CPU 推理</small></div><span class="ok">本机实测</span></article><article><i>06</i><div><h3>浏览器与回归验收</h3><p>66 项自动化测试和两套浏览器回归通过。检查 320 至 1440 像素共 8 种宽度，已复核手动和定时简报的付费条件。</p><small>AC-14 至 AC-16 · Chrome</small></div><span class="ok">实测通过</span></article><article><i>07</i><div><h3>定时 AI 日报</h3><p>开启后只处理新日报。已使用固定时钟和本机真实模型验证。清空、停用和重启有独立模拟测试。</p><small>AC-16 · 定时队列 8 项通过</small></div><span class="ok">本机实测</span></article></section>
+</details><footer><b>接入范围</b><p>本页记录开发与测试结果。尚未连接真实企业账号，未发布到公网。个人 WhatsApp 既有群通过授权的 TXT 或 ZIP 导出包导入。</p></footer>
+</body></html>

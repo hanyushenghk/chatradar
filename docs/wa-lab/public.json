@@ -1,0 +1,185 @@
+{
+  "ac": "AC-20",
+  "baseline": "c45d2820",
+  "formats": {
+    "4digit_ymd": {
+      "exact": 24
+    },
+    "2digit_ymd": {
+      "wrong": 24
+    },
+    "4digit_ydm": {
+      "partial": 24
+    },
+    "2digit_ydm": {
+      "partial": 24
+    },
+    "4digit_dmy": {
+      "exact": 24
+    },
+    "2digit_dmy": {
+      "exact": 24
+    },
+    "4digit_mdy": {
+      "exact": 24
+    },
+    "2digit_mdy": {
+      "exact": 24
+    }
+  },
+  "inputs": {
+    "lorem-2000.txt": {
+      "headers": 2000,
+      "added": 2000,
+      "skipped": 0,
+      "multiline": 0,
+      "warnings": 0
+    },
+    "lorem-merge-part1.txt": {
+      "headers": 300,
+      "added": 300,
+      "skipped": 0,
+      "multiline": 0,
+      "warnings": 0
+    },
+    "lorem-merge-part2.txt": {
+      "headers": 300,
+      "added": 300,
+      "skipped": 0,
+      "multiline": 0,
+      "warnings": 0
+    },
+    "lorem.txt": {
+      "headers": 500,
+      "added": 500,
+      "skipped": 0,
+      "multiline": 0,
+      "warnings": 0
+    },
+    "pokemon.txt": {
+      "headers": 20,
+      "added": 18,
+      "skipped": 2,
+      "multiline": 0,
+      "warnings": 0
+    },
+    "ExampleChat.txt": {
+      "headers": 4547,
+      "added": 3868,
+      "skipped": 679,
+      "multiline": 173,
+      "warnings": 0
+    },
+    "sample.txt": {
+      "headers": 9,
+      "added": 6,
+      "skipped": 3,
+      "multiline": 1,
+      "warnings": 0
+    }
+  },
+  "raw_headers": 7676,
+  "first": {
+    "added": 6992,
+    "duplicates": 0,
+    "skipped": 684
+  },
+  "replay": {
+    "added": 0,
+    "duplicates": 6992,
+    "skipped": 684
+  },
+  "same_chat_in_zip": {
+    "added": 0,
+    "duplicates": 6,
+    "skipped": 3
+  },
+  "daily": {
+    "days": 615,
+    "references": 6992,
+    "topics": 5705,
+    "groups": 7
+  },
+  "ai": [
+    {
+      "mode": "model",
+      "messages": 152,
+      "evidence": 12,
+      "batches": 4,
+      "fallback_batches": 1,
+      "seconds": 1.701
+    },
+    {
+      "mode": "model",
+      "messages": 136,
+      "evidence": 12,
+      "batches": 4,
+      "fallback_batches": 2,
+      "seconds": 1.888
+    },
+    {
+      "mode": "model",
+      "messages": 101,
+      "evidence": 11,
+      "batches": 4,
+      "fallback_batches": 1,
+      "seconds": 1.891
+    },
+    {
+      "mode": "model",
+      "messages": 87,
+      "evidence": 9,
+      "batches": 4,
+      "fallback_batches": 2,
+      "seconds": 1.702
+    },
+    {
+      "mode": "model",
+      "messages": 85,
+      "evidence": 10,
+      "batches": 4,
+      "fallback_batches": 1,
+      "seconds": 1.806
+    },
+    {
+      "mode": "model",
+      "messages": 76,
+      "evidence": 9,
+      "batches": 4,
+      "fallback_batches": 1,
+      "seconds": 1.707
+    },
+    {
+      "mode": "model",
+      "messages": 73,
+      "evidence": 10,
+      "batches": 4,
+      "fallback_batches": 0,
+      "seconds": 1.952
+    },
+    {
+      "mode": "model",
+      "messages": 70,
+      "evidence": 10,
+      "batches": 4,
+      "fallback_batches": 2,
+      "seconds": 1.955
+    },
+    {
+      "mode": "model",
+      "messages": 60,
+      "evidence": 9,
+      "batches": 4,
+      "fallback_batches": 2,
+      "seconds": 1.771
+    },
+    {
+      "mode": "model",
+      "messages": 59,
+      "evidence": 8,
+      "batches": 4,
+      "fallback_batches": 1,
+      "seconds": 1.765
+    }
+  ]
+}

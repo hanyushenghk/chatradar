@@ -1,0 +1,118 @@
+{
+  "ac": "AC-19",
+  "command": "node tests/corpus_browser.cjs",
+  "scope": "local browser / public whatstk TXT examples",
+  "node": "v24.14.0",
+  "playwright": "1.62.1",
+  "source": "sources/whatstk.zip",
+  "stages": {
+    "import": {
+      "passed": true,
+      "submitToReceiptSeconds": 0.212,
+      "requests": 1,
+      "files": 5,
+      "errors": 0,
+      "skipped": 2,
+      "duplicates": 0,
+      "added": 3118,
+      "perFile": {
+        "lorem-2000.txt": {
+          "added": 2000,
+          "duplicates": 0,
+          "skipped": 0
+        },
+        "lorem-merge-part1.txt": {
+          "added": 300,
+          "duplicates": 0,
+          "skipped": 0
+        },
+        "lorem-merge-part2.txt": {
+          "added": 300,
+          "duplicates": 0,
+          "skipped": 0
+        },
+        "lorem.txt": {
+          "added": 500,
+          "duplicates": 0,
+          "skipped": 0
+        },
+        "pokemon.txt": {
+          "added": 18,
+          "duplicates": 0,
+          "skipped": 2
+        }
+      },
+      "seconds": 0.366
+    },
+    "replay": {
+      "passed": true,
+      "submitToReceiptSeconds": 0.2154,
+      "requests": 1,
+      "files": 5,
+      "errors": 0,
+      "skipped": 2,
+      "duplicates": 3118,
+      "added": 0,
+      "perFile": {
+        "lorem-2000.txt": {
+          "added": 0,
+          "duplicates": 2000,
+          "skipped": 0
+        },
+        "lorem-merge-part1.txt": {
+          "added": 0,
+          "duplicates": 300,
+          "skipped": 0
+        },
+        "lorem-merge-part2.txt": {
+          "added": 0,
+          "duplicates": 300,
+          "skipped": 0
+        },
+        "lorem.txt": {
+          "added": 0,
+          "duplicates": 500,
+          "skipped": 0
+        },
+        "pokemon.txt": {
+          "added": 0,
+          "duplicates": 18,
+          "skipped": 2
+        }
+      },
+      "seconds": 0.3154
+    },
+    "source": {
+      "passed": true,
+      "dailyEvidence": 1,
+      "seconds": 0.1781
+    },
+    "search": {
+      "passed": true,
+      "totalAfterReplayAndReload": 3118,
+      "groupMatches": 2000,
+      "loaded": 60,
+      "verifiedFiles": 5,
+      "seconds": 0.1326
+    },
+    "mobile": {
+      "passed": true,
+      "width": 320,
+      "pageErrors": 0,
+      "seconds": 0.0401
+    }
+  },
+  "passed": true,
+  "baseline": "c45d2820",
+  "archiveSHA256": "d5d2cc84f4235331f86de8d6c7d560bd63e40209b63fc92f8d2c70fc5eade42d",
+  "python": "3.9.6",
+  "sourceBytes": 285326,
+  "expected": {
+    "files": 5,
+    "records": 3120,
+    "messages": 3118,
+    "skipped": 2
+  },
+  "chrome": "159.0.8154.113",
+  "seconds": 1.6701
+}

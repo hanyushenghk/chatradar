@@ -1,0 +1,154 @@
+{
+  "ac": "AC-18",
+  "baseline": "c45d2820",
+  "synthetic_chat": true,
+  "scope": "importer.parse_file, Store.add (base64), scheduled rule reports",
+  "sources": {
+    "digits.zip": "beaca4fb849cad13103b2cffba913b3d7fdb5f15222da4ddd07187b3c38a757a",
+    "stickers.zip": "8e531e06ba3279d1c5d07732dbea61a3d053ba5c22d76fbd47c8f0d83a5dba94"
+  },
+  "digits": {
+    "source": "Free Spoken Digit Dataset",
+    "original_seconds": 1312.303,
+    "selected_seconds": 26.344,
+    "max_delta_ms": 0.0
+  },
+  "assets": {
+    "webp": 46,
+    "chime": 1,
+    "wav": 3000,
+    "opus": 60
+  },
+  "conversion": {
+    "method": "afconvert Opus in CAF, packet copy to Ogg, afconvert decode",
+    "speakers": 6,
+    "digits": 10,
+    "takes_per_cell": 1,
+    "opus_magic_and_decode_ok": 60,
+    "duration_error_below_ms": 40
+  },
+  "reuse": "60 Opus files are conversions of 60 of the 3000 WAVs. Both dialects reuse all assets. Negative cases, captions and replays reuse them again.",
+  "unique_recording_hashes": 3000,
+  "direct_rejected": 3107,
+  "formats": {
+    "ios": {
+      "media_only_zips_rejected_no_messages": 4,
+      "text_added": 8,
+      "attachments_skipped": 3107,
+      "replay_duplicates": 8,
+      "replay_added": 0,
+      "mixed_zips": 4,
+      "largest_zip_bytes": 6437780,
+      "daily_messages": 8,
+      "oversize_bytes": 10870456,
+      "oversize_rejected": 1
+    },
+    "android": {
+      "media_only_zips_rejected_no_messages": 4,
+      "text_added": 8,
+      "attachments_skipped": 3107,
+      "replay_duplicates": 8,
+      "replay_added": 0,
+      "mixed_zips": 4,
+      "largest_zip_bytes": 6438814,
+      "daily_messages": 8,
+      "oversize_bytes": 10871599,
+      "oversize_rejected": 1
+    }
+  },
+  "captions": {
+    "ios": {
+      "cases": 46,
+      "retained": 46,
+      "in_extract": 46,
+      "filename_in_message": 46,
+      "filename_in_report": 46,
+      "marker_in_report": 46,
+      "missing": 0
+    },
+    "android": {
+      "cases": 46,
+      "retained": 46,
+      "in_extract": 46,
+      "filename_in_message": 46,
+      "filename_in_report": 46,
+      "marker_in_report": 46,
+      "missing": 0
+    }
+  },
+  "twi": {
+    "source": "mGhana-ST Twi (public WAV originating from WhatsApp, not original Opus files)",
+    "dataset_revision": "8f3864b80b3b784f8eb0f46340ce873bdb21852f",
+    "samples": 48,
+    "failures": [],
+    "validated_wav": 48,
+    "unique_wav": 48,
+    "original_seconds": 221.2353,
+    "min_seconds": 1.0778,
+    "max_seconds": 8.9178,
+    "opus_magic_and_decode_ok": 48,
+    "max_delta_ms": 0.0,
+    "reuse": "Each Ogg Opus is derived from one source WAV. Both formats are tested twice by dialect.",
+    "wav": {
+      "ios": {
+        "media_only_zips_rejected_no_messages": 6,
+        "text_added": 12,
+        "attachments_skipped": 48,
+        "replay_duplicates": 12,
+        "replay_added": 0,
+        "mixed_zips": 6,
+        "largest_zip_bytes": 6155569,
+        "daily_messages": 12,
+        "oversize_bytes": 30952538,
+        "oversize_rejected": 1
+      },
+      "android": {
+        "media_only_zips_rejected_no_messages": 6,
+        "text_added": 12,
+        "attachments_skipped": 48,
+        "replay_duplicates": 12,
+        "replay_added": 0,
+        "mixed_zips": 6,
+        "largest_zip_bytes": 6155626,
+        "daily_messages": 12,
+        "oversize_bytes": 30952629,
+        "oversize_rejected": 1
+      },
+      "direct_rejected": 48
+    },
+    "opus": {
+      "ios": {
+        "media_only_zips_rejected_no_messages": 1,
+        "text_added": 2,
+        "attachments_skipped": 48,
+        "replay_duplicates": 2,
+        "replay_added": 0,
+        "mixed_zips": 1,
+        "largest_zip_bytes": 1320554,
+        "daily_messages": 2
+      },
+      "android": {
+        "media_only_zips_rejected_no_messages": 1,
+        "text_added": 2,
+        "attachments_skipped": 48,
+        "replay_duplicates": 2,
+        "replay_added": 0,
+        "mixed_zips": 1,
+        "largest_zip_bytes": 1320652,
+        "daily_messages": 2
+      },
+      "direct_rejected": 48
+    }
+  },
+  "limits": [
+    "FSDD audio is spoken digits, not WhatsApp voice messages. The sticker chime is not speech.",
+    "TXT-only extraction. No speech transcription, image understanding or real WhatsApp export tested.",
+    "Pure attachment exports have no valid text messages. Files over 8 MiB are unsupported."
+  ],
+  "transport_passed": true,
+  "findings": [
+    "ios: captioned media exposes filename or marker in daily report",
+    "android: captioned media exposes filename or marker in daily report"
+  ],
+  "passed": false
+}
